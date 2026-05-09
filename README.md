@@ -100,7 +100,7 @@ pytest
 
 ### 信号山脉视图
 
-![信号山脉视图](screenshots/5G%20路测信号可视化指挥大屏截图2.png)
+![RSRP / SINR 走势与弱覆盖明细](screenshots/5G%20路测信号可视化指挥大屏截图2.png)
 
 ### 3D 曲面热场视图
 
