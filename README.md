@@ -96,15 +96,15 @@ pytest
 
 ### 指挥大屏总览
 
-![指挥大屏总览](screenshots/01-dashboard-overview.png)
+![指挥大屏总览](screenshots/5G%20路测信号可视化指挥大屏截图1.png)
 
 ### 信号山脉视图
 
-![信号山脉视图](screenshots/02-mountain-view.png)
+![信号山脉视图](screenshots/5G%20路测信号可视化指挥大屏截图2.png)
 
 ### 3D 曲面热场视图
 
-![3D 曲面热场视图](screenshots/03-surface-view.png)
+![3D 曲面热场视图](screenshots/5G%20路测信号可视化指挥大屏截图3.png)
 
 ## 交付说明
 
