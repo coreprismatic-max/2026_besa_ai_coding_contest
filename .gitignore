@@ -1,0 +1,11 @@
+.venv/
+.pycache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+.streamlit/secrets.toml
+
+# Local planning / internal notes, not part of contest deliverables
+遗留事务.md
+5G路测信号可视化指挥大屏详细设计文档.md
